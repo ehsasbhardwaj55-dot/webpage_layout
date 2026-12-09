@@ -1,0 +1,155 @@
+.features{
+  display: grid;
+  grid-template-columns: 200px 200px;
+  gap: 10px;
+  color: black;
+  text-align: center;
+}
+
+.card1{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-column: 1/4;
+  height: 50px;
+  padding-top: 20px;
+
+}
+.card2{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-row: 2/10;
+  grid-column: 1/3;
+  width: 350px;
+  height: 100px;
+  padding: 30px;
+  padding-top: 100px;
+
+}
+.card3{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-column:3/4;
+  grid-row:2/6 ;
+  padding-top: 50px;
+  
+}
+.card4{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-column:3/4 ;
+  grid-row: 6/10;
+  padding-top: 40px;
+}
+.card5{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-row:10/14 ;
+  grid-column: 2/4;
+  padding-top: 5px;
+  
+}
+.card6{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-column: 1/4;
+}
+.card7{
+  border: 2px solid black;
+  background-color: aqua;
+  grid-row: 10/14;
+  padding-top: 5px;
+}
+.Main{
+  text-align: center;
+}
+.box_1{
+  color: white;
+  background-color: rgb(5, 5, 39);
+  padding-top: 2px;
+  padding-bottom: 20px;
+  margin-bottom: 0px;
+  height: 100px;
+}
+
+#head{
+  color: lightskyblue;
+}
+.box_2{
+  color: ghostwhite;
+  background: linear-gradient(
+    to right ,
+    #0f172a ,
+    #1e40af
+  );
+  height: 250px;
+  padding: 10px;
+  margin: 0px;
+}
+
+#explore_button{
+  background-color:lightskyblue ;
+  margin-top: 25px;
+  padding: 10px;
+  margin-left: 200px;
+  margin-right: 200px;
+  border-radius: 5px;
+}
+.box_3{
+  color: dimgrey;
+  display: flex;
+  flex-direction: column;
+  background-color:aliceblue;
+}
+#box3_text{
+  color: #0f172a;
+}
+#card1{
+  border: 2px solid color black;
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 120px;
+  margin-right: 120px;
+  padding-bottom: 15px;
+}
+#card1_text{
+  color: blue;
+}
+#button{
+  background-color: blue;
+  color: white;
+  height: 30px;
+  border-radius: 2px;
+}
+img{
+  height: 100px;
+  padding: 30px;
+}
+#card2{
+  border: 2px solid color black;
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 120px;
+  margin-right: 120px;
+  margin-top: 50px;
+  padding-bottom: 15px;
+
+}
+
+#card3{
+  border: 2px solid color black;
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 120px;
+  margin-right: 120px;
+  margin-top: 50px;
+  padding-bottom: 15px;
+}
+#card4{
+  border: 2px solid color black;
+  background-color: white;
+  border-radius: 10px;
+  margin-left: 120px;
+  margin-right: 120px;
+  margin-top: 50px;
+  padding-bottom: 15px;
+}
